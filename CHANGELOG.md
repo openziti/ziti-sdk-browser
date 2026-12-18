@@ -1,3 +1,7 @@
+## [0.23.1](https://github.com/openziti/ziti-sdk-browser/compare/v0.23.0...v0.23.1) (2026-12-18)
+
+
+
 # [0.23.0](https://github.com/openziti/ziti-sdk-browser/compare/v0.22.0...v0.23.0) (2025-12-05)
 
 
